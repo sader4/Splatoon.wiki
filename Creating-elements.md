@@ -42,4 +42,4 @@ All elements which are relative to object positions include additional options t
 
 <u>**Rotation Limit:**</u> Only displays the element when within 2 set degrees of rotation.
 
-<u>**Object Life Time:**</u> Only displays element when the specific game object has been on the field for a certain length of time.
+<u>**Object Life Time:**</u> Only displays the element when the specific game object has been on the field for a certain length of time.
