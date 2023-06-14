@@ -28,6 +28,6 @@ Triggers will trigger based upon the Splatoon log function which can be found in
 
 ![image](https://github.com/sader4/Splatoon/assets/35018982/367246ad-1ad9-4bd1-a7bb-a0935fd86ebb)
 
-Some common types of triggers include casting triggers such as (12377>33540). 12377 is the Name ID of the actor and 33540 is the ID of the ability being cast. Another type is a VFX trigger in which a marker showing over a player's head can be used to cause an element to appear. Boss voice lines that appear on the screen can also be used.
+Some common types of triggers include casting triggers such as (12377>33540). 12377 is the Name ID of the actor and 33540 is the ID of the ability being cast. Another type is a VFX trigger in which a marker showing over a player's head can be used to cause an element to appear. Boss voice lines that appear on the screen are another common usage to indicate things such as a specific mechanic about to happen, or a phase change.
 
 
