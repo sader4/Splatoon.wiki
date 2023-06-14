@@ -30,4 +30,4 @@ All elements which are relative to object positions include additional options t
 
 <u>**Targeted Object:**</u> Self (your character), Targeted enemy, or most commonly, Game object with specific data.
 
-<u>**Single / Multiple Attributes:**</u> A list of different attributes that can be chosen to select a specific game actor based on data specific to that actor. When choosing multiple attributes, ALL attributes chosen must be true (AND functionaly). All ID attributes must be entered in Hexadecimal format.
+<u>**Single / Multiple Attributes:**</u> A list of different attributes that can be chosen to select a specific game actor based on data specific to that actor. When choosing multiple attributes, ALL attributes entered must be true (AND functionaly). All ID attributes must be entered in hexadecimal format.
