@@ -8,7 +8,7 @@ A list of options will then be presented in the right pane when you click on the
 
 <u>**Group:**</u> Groups are the yellow categories shown on the left side that group presets together, usually based on the specific fight. Either select a group or type in a new group name and press Add.
 
-<u>**Enabled and Phase Selection:**</u> Enable can be checcked or unchecked to enable or disable the entire layout. Phase selection only works for _certain_ fights which have multiple phases but it's generally safe to just leave it on Any Phase.
+<u>**Enabled and Phase Selection:**</u> Enable can be checked or unchecked to enable or disable the entire layout. Phase selection only works for _certain_ fights which have multiple phases but it's generally safe to just leave it on Any Phase.
 
 <u>**Display Conditions:**</u> This determines when and how the layout will be shown. Most of these are self explainatory except triggers which will be touched upon down below.
 
