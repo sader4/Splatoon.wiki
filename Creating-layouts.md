@@ -12,7 +12,7 @@ A list of options will then be presented in the right pane when you click on the
 
 <u>**Display Conditions:**</u> This determines when and how the layout will be shown. Most of these are self explainatory except triggers which will be touched upon down below.
 
-<u>**Zone Whitelist or Blacklist:**</u> This determines in which zones of the game the layout will operate in. It defaults to whitelisiting the current zone the layout is created in. When in whitelist mode, it will only appear in the selected zones, and when in blacklist mode, it will appear in every zone except the zones selected.
+<u>**Zone Whitelist or Blacklist:**</u> This determines in which zones of the game the layout will operate in. It defaults to whitelisiting the current zone the layout was created in. When in whitelist mode, it will only appear in the selected zones, and when in blacklist mode, it will appear in every zone except the zones selected.
 
 <u>**Job Lock:**</u> Can be used to make the selected layout only work when on a specific job.
 
