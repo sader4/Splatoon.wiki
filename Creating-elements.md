@@ -35,3 +35,11 @@ All elements which are relative to object positions include additional options t
 <u>**Targetability:**</u> Elements will be displayed only on targetable actors, untargetable ones, or only ones that are visible on the screen (can also be untargetable).
 
 <u>**While (not) Casting:**</u> Controls whether the element will be displayed only when the specified actor is casting or not casting an ability. Specific casts can be added by clicking -No values- and typing in the cast ID of the cast. Casts can also be added by name using the "Add all by name:" box. Can also be limited by cast time to only show during a specific time of the cast.
+
+<u>**Status Requirement:**</u> Requires a specific status (buff or debuff) to be on the selected game actor. As with casts, can add by the ID or the name, as well as by the time remaining on the status. Can be set to also require all statuses to be present, or inverely, any status to be misssing.
+
+<u>**Distance Limit:**</u> Distinctly different from the Distance Limit in the layout screen in that this checks the distance from the element to a specified XYZ coordinate on the field.
+
+<u>**Rotation Limit:**</u> Only displays the element when within 2 set degrees of rotation.
+
+<u>**Object Life Time:**</u> Only displays element when the specific game object has been on the field for a certain length of time.
