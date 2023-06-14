@@ -16,7 +16,7 @@ A list of options will then be presented in the right pane when you click on the
 
 <u>**Job Lock:**</u> Can be used to make the selected layout only work when on a specific job.
 
-<u>**Distance Limit:**</u> Enable this to make the layout only show when your character is within a certain distance from either a) Distance to current target or b) Distance to element (the stuff that is drawen on the screen).
+<u>**Distance Limit:**</u> Enable this to make the layout only show when your character is within a certain distance from either a) Distance to current target or b) Distance to element (the stuff that is drawn on the screen).
 
 <u>**Freeze:**</u> This option can cause elements on the screen to freeze in place regardless of other interactions such as the triggering actor moving. Freeze for x amount of seconds. Refreeze interval is the amount of time before it can be refrozen. Display delay is the amount of time before the frozen element is shown.
 
