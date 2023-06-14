@@ -31,3 +31,7 @@ All elements which are relative to object positions include additional options t
 <u>**Targeted Object:**</u> Self (your character), Targeted enemy, or most commonly, Game object with specific data.
 
 <u>**Single / Multiple Attributes:**</u> A list of different attributes that can be chosen to select a specific game actor based on data specific to that actor. When choosing multiple attributes, ALL attributes entered must be true (AND functionaly). All ID attributes must be entered in hexadecimal format.
+
+<u>**Targetability:**</u> Elements will be displayed only on targetable actors, untargetable ones, or only ones that are visible on the screen (can also be untargetable).
+
+<u>**While (not) Casting:**</u> Controls whether the element will be displayed only when the specified actor is casting or not casting an ability. Specific casts can be added by clicking -No values- and typing in the cast ID of the cast. Casts can also be added by name using the "Add all by name:" box. Can also be limited by cast time to only show during a specific time of the cast.
