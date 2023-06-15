@@ -1,1 +1,1 @@
-x
+Welcome to the Splatoon Wiki!
