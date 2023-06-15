@@ -22,5 +22,16 @@ This will draw flashing orange/red lines from your character to every actor curr
 
 ![image](https://github.com/sader4/Splatoon/assets/35018982/9436a0ef-07f1-422b-aa01-256bd7e9af8a)
 
+# Logger and Explorer
+
+Enabling the logger tab will keep a list of actors that spawn. Clicking the find button will tether your character to that actor in the field.
+
+![image](https://github.com/sader4/Splatoon/assets/35018982/cc51a211-0ab7-4556-8de4-cfb984e1d85e)
+
+These actors can be further explored in the Explorer tab. Here more data is listed about said actor, such as what they are casting and any statuses they may have.
+
+![image](https://github.com/sader4/Splatoon/assets/35018982/44d81eb2-ad58-475f-b7b6-a4c19df53b60)
+
+
 
 
