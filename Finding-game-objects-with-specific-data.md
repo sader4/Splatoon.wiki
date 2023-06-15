@@ -34,7 +34,7 @@ These actors can be further explored in the Explorer tab. Here more data is list
 
 This could be used to show the AOE emanating from that untargetable enemy by specifying to only show while casting 33518 (Ray of Light), drawing a line 45y from the direction the enemy is facing (account for rotation) like so:
 
-![image](https://github.com/sader4/Splatoon/assets/35018982/3d3beb2d-051b-437c-9884-dc1d9023b2a0)
+![image](https://github.com/sader4/Splatoon/assets/35018982/2a4c6dac-087f-4b1f-b692-d88ad9e8d31f)
 
 
 
