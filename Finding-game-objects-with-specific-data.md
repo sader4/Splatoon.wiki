@@ -12,4 +12,15 @@ To make an element using this information, data could be entered in this way. Th
 
 ![image](https://github.com/sader4/Splatoon/assets/35018982/bc357a8c-c191-43b3-9490-bf037e06be39)
 
+# Find
+
+The Find tab under Tools can also be used to explore actors in the field. Adding a searched object with * and checking "Include Untargetable" will allow you to see all current actors in the field.
+
+![image](https://github.com/sader4/Splatoon/assets/35018982/f32b5089-240e-45b0-964e-7005df81ab00)
+
+This will draw flashing orange/red lines from your character to every actor currently spawned.
+
+![image](https://github.com/sader4/Splatoon/assets/35018982/9436a0ef-07f1-422b-aa01-256bd7e9af8a)
+
+
 
