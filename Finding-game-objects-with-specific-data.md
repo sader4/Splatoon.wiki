@@ -8,7 +8,7 @@ For example, in P11S the boss will cast Jury Overwhelming which spawns delayed A
 
 ![image](https://github.com/sader4/Splatoon/assets/35018982/5cc60fd2-90e6-488d-b4ed-4869e681cb0e)
 
-To make an element using this information, data could be entered in this way. This will display donuts under every player's feet at the end of the Jury Overwhelming cast.
+To make an element using this information, data could be entered in this way. This will display donuts under every player's feet at the end of the Jury Overwhelming (Dark) cast.
 
 ![image](https://github.com/sader4/Splatoon/assets/35018982/bc357a8c-c191-43b3-9490-bf037e06be39)
 
